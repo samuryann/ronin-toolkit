@@ -1,0 +1,12 @@
+{
+  "name": "kata",
+  "description": "Walks you through a runbook, plan or procedure one step at a time, teaching what each step and command actually does: the picture first, then each step with why, the command broken down, what you should see, and how to undo it",
+  "author": {
+    "name": "Samuryann",
+    "url": "https://github.com/samuryann"
+  },
+  "homepage": "https://github.com/samuryann/ronin-toolkit",
+  "repository": "https://github.com/samuryann/ronin-toolkit",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["runbook", "guide", "walkthrough", "teach", "implementation", "sysadmin", "msp"]
+}

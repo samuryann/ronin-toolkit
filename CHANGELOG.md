@@ -4,6 +4,9 @@ All notable changes to ronin-toolkit. The plugin version is the git commit.
 
 ## 2026-12-03
 
+### kata: new plugin
+- `/kata:kata` walks you through a runbook, plan or procedure one step at a time, teaching what each step and command does: the picture first, then each step with why, the command broken down, what you should see, and an undo for every change. Faithful to the source; gaps are flagged, never guessed.
+
 ### sensei: new plugin
 - `/sensei:sensei` explains technical things like a good teacher: the real mechanism in plain sentences, the jargon mapped to plain ideas, and why it matters to your situation. Three modes: a named topic, whatever you're working on, or a recap of what broke and what a fix changed. One analogy at most, always with where it breaks.
 

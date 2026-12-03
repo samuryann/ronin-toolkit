@@ -12,6 +12,7 @@ In Japanese history, a *ronin* was a samurai with no master. These days they're 
 | 📜 [`ticket-notes`](#ticket-notes) | Turns rough notes or the work in a conversation into a paste-ready PSA ticket note, with nothing made up |
 | 🏯 [`shogun`](#shogun) | Turns a thread into a commander that never blocks: work goes to background agents on the cheapest model, tracked in a ledger |
 | 🥋 [`sensei`](#sensei) | Explains the technical thing in front of you like a good teacher: the real mechanism in plain sentences, without the wall of jargon |
+| 🧭 [`kata`](#kata) | Walks you through a runbook or plan one step at a time, teaching what each step and command actually does |
 
 ## Install
 
@@ -46,6 +47,11 @@ Then install the plugins you want, each on its own:
 🥋 **sensei**: plain-language explanations
 ```
 /plugin install sensei@ronin-toolkit
+```
+
+🧭 **kata**: step-by-step guided implementation
+```
+/plugin install kata@ronin-toolkit
 ```
 
 Then turn on updates: `/plugin` → **Marketplaces** → **ronin-toolkit** → **Enable auto-update**.
@@ -165,6 +171,17 @@ Every explanation has the same shape: **The short version** (the answer in a sen
 It writes for a senior IT generalist who isn't a specialist in this topic, so it skips what a subnet is and explains what a Diffie-Hellman group actually does. At most one analogy, and it always says where the analogy breaks. About 400 words, ending with an offer to go deeper on one named piece.
 
 **Footprint:** about 65 tokens per session while installed, and about 820 each time it explains something.
+
+<a id="kata"></a>
+## 🧭 kata
+
+Runbooks are written for the person who wrote them. kata turns one into a walk you can follow while you do the work: it teaches what each step and command actually does, so you understand the change instead of pasting lines on faith. Type `/kata:kata` with a runbook, plan or procedure in the conversation or project folder, or say "walk me through what we're doing". It works on its own or inside a phased session, and writes no files.
+
+The first message gives you the picture: **What we're doing** (the goal and how the pieces actually work together), a short **Before you start** checklist, and the whole route as one-line step titles. Then step 1, and only step 1. Each step has **Why**, **Do** (the command, broken down part by part the first time it appears), **You should see**, **If not** where it matters, and **Undo** for every change. Risky changes get their own step and are marked. Reply `done`, `copied` or paste the output: kata reads it, tells you briefly what it shows and why it matters, then gives the next step.
+
+It stays faithful to the source: commands and values are carried over exactly, anything marked unverified stays marked, and a missing fact shows as `«confirm: …»` instead of a guess. With no runbook at all it offers to draft one first. Lost your place after a long session? Run it again and it picks up at the next step.
+
+**Footprint:** about 55 tokens per session while installed, and about 1.1k when you start a walk.
 
 ## License
 
