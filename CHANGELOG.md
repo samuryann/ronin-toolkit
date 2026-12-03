@@ -2,6 +2,11 @@
 
 All notable changes to ronin-toolkit. The plugin version is the git commit.
 
+## 2026-12-03
+
+### sensei: new plugin
+- `/sensei:sensei` explains technical things like a good teacher: the real mechanism in plain sentences, the jargon mapped to plain ideas, and why it matters to your situation. Three modes: a named topic, whatever you're working on, or a recap of what broke and what a fix changed. One analogy at most, always with where it breaks.
+
 ## 2026-10-27
 
 ### shogun: new plugin

@@ -24,6 +24,11 @@
       "name": "shogun",
       "source": "./plugins/shogun",
       "description": "Non-blocking commander: /shogun sends work to background agents on the cheapest model that can do it, tracks them in a ledger and reports, with hard safety rules in every brief"
+    },
+    {
+      "name": "sensei",
+      "source": "./plugins/sensei",
+      "description": "Explains the technical thing in front of you like a good teacher: real mechanism in plain sentences, jargon mapped to plain ideas, and fix recaps"
     }
   ]
 }
