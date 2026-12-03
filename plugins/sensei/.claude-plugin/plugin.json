@@ -1,0 +1,12 @@
+{
+  "name": "sensei",
+  "description": "Explains the technical thing in front of you like a good teacher: the real mechanism in plain sentences, the jargon mapped to plain ideas, and why it matters to your situation. Also recaps what broke and what a fix changed",
+  "author": {
+    "name": "Samuryann",
+    "url": "https://github.com/samuryann"
+  },
+  "homepage": "https://github.com/samuryann/ronin-toolkit",
+  "repository": "https://github.com/samuryann/ronin-toolkit",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["explain", "teach", "learning", "troubleshooting", "sysadmin", "msp", "networking"]
+}

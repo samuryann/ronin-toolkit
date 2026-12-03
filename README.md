@@ -11,6 +11,7 @@ In Japanese history, a *ronin* was a samurai with no master. These days they're 
 | 🛡️ [`fortigate-meraki`](#fortigate-meraki) | A FortiGate & Meraki engineer subagent that knows the silent-fail traps, plans changes with rollback, and reads debug output |
 | 📜 [`ticket-notes`](#ticket-notes) | Turns rough notes or the work in a conversation into a paste-ready PSA ticket note, with nothing made up |
 | 🏯 [`shogun`](#shogun) | Turns a thread into a commander that never blocks: work goes to background agents on the cheapest model, tracked in a ledger |
+| 🥋 [`sensei`](#sensei) | Explains the technical thing in front of you like a good teacher: the real mechanism in plain sentences, without the wall of jargon |
 
 ## Install
 
@@ -40,6 +41,11 @@ Then install the plugins you want, each on its own:
 🏯 **shogun**: background agent commander
 ```
 /plugin install shogun@ronin-toolkit
+```
+
+🥋 **sensei**: plain-language explanations
+```
+/plugin install sensei@ronin-toolkit
 ```
 
 Then turn on updates: `/plugin` → **Marketplaces** → **ronin-toolkit** → **Enable auto-update**.
@@ -148,6 +154,17 @@ Every brief ends with a fixed rules block: agents never run anything on client s
 **Credit:** shogun is a reimagined take on [orchestrator-skill](https://github.com/olivieropinotti/orchestrator-skill) by [Oliviero Pinotti](https://github.com/olivieropinotti), rebuilt for our own purpose: cheapest model first, IT safety rules in every brief, and a ledger built for client work. The original is MIT licensed; its licence ships with the plugin as `LICENSE-upstream`.
 
 **Footprint:** about 50 tokens per session while installed, and about 1.3k when you start it.
+
+<a id="sensei"></a>
+## 🥋 sensei
+
+Explains the technical thing in front of you the way a good teacher would: human enough to read in one go, technical enough that you understand what is really happening. Type `/sensei:sensei` with a topic, a pasted log or a file path, or with nothing to explain whatever you are working on right now. It also fires when you say you don't get something, or ask "what did we just do?" after a fix.
+
+Every explanation has the same shape: **The short version** (the answer in a sentence or two), **What's actually happening** (the real mechanism, step by step, in the order it happens), **The real terms** (each piece of jargon mapped to the plain idea, so the next vendor doc makes sense), and **Why it matters here** (how it shows up in your situation). After a fix, the middle becomes what broke and why, then what changed and why that fixes it.
+
+It writes for a senior IT generalist who isn't a specialist in this topic, so it skips what a subnet is and explains what a Diffie-Hellman group actually does. At most one analogy, and it always says where the analogy breaks. About 400 words, ending with an offer to go deeper on one named piece.
+
+**Footprint:** about 65 tokens per session while installed, and about 820 each time it explains something.
 
 ## License
 
