@@ -29,6 +29,11 @@
       "name": "sensei",
       "source": "./plugins/sensei",
       "description": "Explains the technical thing in front of you like a good teacher: real mechanism in plain sentences, jargon mapped to plain ideas, and fix recaps"
+    },
+    {
+      "name": "kata",
+      "source": "./plugins/kata",
+      "description": "Walks you through a runbook or plan one step at a time, teaching what each step and command does, with an undo for every change"
     }
   ]
 }
